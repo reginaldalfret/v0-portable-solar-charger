@@ -5,12 +5,12 @@ import { Github, Linkedin, Mail } from "lucide-react"
 
 export default function TeamSection() {
   const team = [
-    { name: "Divya dharshini V", role: "Lead Engineer", expertise: "Hardware Design" },
-    { name: "Tharika P", role: "Electronics Specialist", expertise: "Circuit Design" },
-    { name: "Lokeshwaran V", role: "Software Lead", expertise: "IoT & Firmware" },
-    { name: "Chris anto R", role: "Business Lead", expertise: "Market Strategy" },
-    { name: "Sirivasan M", role: "Mechanical Engineer", expertise: "Product Design" },
-    { name: "Rakshitha S", role: "Sustainability Lead", expertise: "Environmental Impact" },
+    { name: "Divya dharshini V", role: "Bio Technology", expertise: "Bio Technology" },
+    { name: "Tharika P", role: "Bio Technology", expertise: "Bio Technology" },
+    { name: "Lokeshwaran V", role: "Bio Technology", expertise: "Bio Technology" },
+    { name: "Chris anto R", role: "Bio Technology", expertise: "Bio Technology" },
+    { name: "Sirivasan M", role: "Bio Technology", expertise: "Bio Technology" },
+    { name: "Rakshitha S", role: "Bio Technology", expertise: "Bio Technology" },
   ]
 
   return (
