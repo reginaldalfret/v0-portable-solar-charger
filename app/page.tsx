@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Main landing page composing all portable solar charger showcase sections.
+ */
 
 import { useState, useEffect } from "react"
 import Navigation from "@/components/navigation"
