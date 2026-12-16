@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Environmental and social impact metrics section.
+ */
 
 import { useState } from "react"
 import { Users, Leaf, DollarSign, Briefcase } from "lucide-react"
