@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Feasibility analysis section detailing cost, efficiency, and deployment.
+ */
 
 import { CheckCircle, AlertCircle } from "lucide-react"
 import { Card } from "@/components/ui/card"
