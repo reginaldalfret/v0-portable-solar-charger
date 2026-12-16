@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Project team members and roles section.
+ */
 
 import { Card } from "@/components/ui/card"
 import { Github, Linkedin, Mail } from "lucide-react"
