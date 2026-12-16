@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Hero banner introducing the portable solar charger product.
+ */
 
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
