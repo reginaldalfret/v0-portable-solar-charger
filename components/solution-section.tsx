@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Proposed portable solar charger solution overview section.
+ */
 
 import { Battery, Zap, Wifi, Shield, Cloud, Lightbulb } from "lucide-react"
 import { Card } from "@/components/ui/card"
