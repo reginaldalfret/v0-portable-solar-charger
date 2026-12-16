@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Interactive demo section simulating solar charging performance.
+ */
 
 import { useState } from "react"
 import { Slider } from "@/components/ui/slider"
