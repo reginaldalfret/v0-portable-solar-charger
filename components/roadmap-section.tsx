@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Product development and rollout roadmap section.
+ */
 
 import { Card } from "@/components/ui/card"
 import { CheckCircle, Circle } from "lucide-react"
