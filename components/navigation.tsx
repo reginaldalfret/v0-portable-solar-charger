@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Top navigation bar with section anchor links.
+ */
 
 import { useState, useEffect } from "react"
 import { Menu, X } from "lucide-react"
