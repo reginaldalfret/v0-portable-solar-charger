@@ -1,4 +1,7 @@
 'use client'
+/**
+ * @fileoverview Reusable Slider UI primitive for interactive controls.
+ */
 
 import * as React from 'react'
 import * as SliderPrimitive from '@radix-ui/react-slider'
