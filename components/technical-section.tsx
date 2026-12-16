@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Technical specifications and hardware architecture section.
+ */
 
 import { useState } from "react"
 import { ChevronDown } from "lucide-react"
