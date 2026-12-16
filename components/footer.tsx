@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Site footer component with navigation links and attribution.
+ */
 
 import { Github, Linkedin, Twitter, Instagram } from "lucide-react"
 
