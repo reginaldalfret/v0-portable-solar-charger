@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Problem statement section highlighting off-grid power challenges.
+ */
 
 import { Globe, AlertTriangle, Zap } from "lucide-react"
 import { Card } from "@/components/ui/card"
