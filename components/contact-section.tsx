@@ -1,4 +1,7 @@
 "use client"
+/**
+ * @fileoverview Contact section component for inquiries and feedback.
+ */
 
 import type React from "react"
 
