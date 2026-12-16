@@ -1,3 +1,6 @@
+/**
+ * @fileoverview PostCSS configuration for Tailwind CSS.
+ */
 /** @type {import('postcss-load-config').Config} */
 const config = {
   plugins: {
